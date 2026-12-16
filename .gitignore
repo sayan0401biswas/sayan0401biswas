@@ -1,0 +1,10 @@
+
+node_modules/
+
+# Generated data
+profile/data/
+
+# Original personal photo - keep private
+assets/myphoto.jpg
+
+.DS_Store

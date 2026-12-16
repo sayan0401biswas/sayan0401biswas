@@ -1,0 +1,49 @@
+
+{
+  "username": "sayan0401biswas",
+  "name": "Sayan Biswas",
+  "role": "B.Tech CSE Student",
+  "college": "MAKAUT",
+  "location": "West Bengal, India",
+  "interests": [
+    "Python",
+    "Artificial Intelligence",
+    "Machine Learning",
+    "Technology"
+  ],
+  "theme": {
+    "accent": "#ff3b3b",
+    "background": "#0d1117",
+    "text": "#f0f6fc"
+  },
+  "projects": [
+    {
+      "name": "Personal Portfolio",
+      "description": "Personal portfolio website",
+      "url": "https://github.com/sayan0401biswas/sayan0401biswas.github.io",
+      "tech": "HTML, JavaScript"
+    },
+    {
+      "name": "Portfolio App",
+      "description": "Installable personal portfolio web app",
+      "url": "https://github.com/sayan0401biswas/sayan-portfolio-app",
+      "tech": "Web Development"
+    },
+    {
+      "name": "Attendance Management",
+      "description": "Student attendance system with SQLite and CSV export",
+      "url": "https://github.com/sayan0401biswas/student-attendance-management-system",
+      "tech": "Python, SQLite"
+    },
+    {
+      "name": "Biswas Pharmacy Website",
+      "description": "Official pharmacy website",
+      "url": "https://github.com/sayan0401biswas/biswas-pharmacy-website",
+      "tech": "HTML"
+    }
+  ],
+  "socials": {
+    "linkedin": "",
+    "instagram": ""
+  }
+}

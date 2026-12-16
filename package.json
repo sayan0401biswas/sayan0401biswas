@@ -1,0 +1,31 @@
+{
+  "name": "sayan0401biswas",
+  "version": "1.0.0",
+  "description": "<!-- **sayan0401biswas/sayan0401biswas** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "fetch": "node profile/fetch.mjs",
+    "render": "node profile/render.mjs",
+    "build": "npm run fetch && npm run render"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sayan0401biswas/sayan0401biswas.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/sayan0401biswas/sayan0401biswas/issues"
+  },
+  "homepage": "https://github.com/sayan0401biswas/sayan0401biswas#readme",
+  "dependencies": {
+    "sharp": "^0.35.6",
+    "simple-icons": "^16.41.0"
+  },
+  "devDependencies": {
+    "subset-font": "^2.10.0"
+  }
+}

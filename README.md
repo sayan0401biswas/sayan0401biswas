@@ -1,16 +1,16 @@
-## Hi there 👋
 
-<!--
-**sayan0401biswas/sayan0401biswas** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<div align="center">
 
-Here are some ideas to get you started:
+<img src="assets/header.svg" width="100%" />
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<img src="assets/about.svg" width="100%" />
+
+<img src="assets/stack.svg" width="100%" />
+
+<img src="assets/stats.svg" width="100%" />
+
+<img src="assets/projects.svg" width="100%" />
+
+<img src="assets/footer.svg" width="100%" />
+
+</div>
