@@ -44,7 +44,7 @@
 
     
     <text x="35" y="115" class="value" fill="#f0f6fc">
-      0
+      7
     </text>
 
     <text x="35" y="150" class="label">
@@ -60,7 +60,7 @@
     </text>
   
     <text x="375" y="115" class="value" fill="#f0f6fc">
-      0
+      34
     </text>
 
     <text x="375" y="150" class="label">
